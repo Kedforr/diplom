@@ -1,0 +1,73 @@
+molregno,molecule_chembl_id,canonical_smiles,target_chembl_id,source_target_names,source_organisms,n_source_targets,n_measurements,min_pchembl,median_pchembl,max_pchembl,target_name,target_organism,is_active_pchembl6
+433703,CHEMBL401913,Cc1cc(C)nc(NC(=O)NS(=O)(=O)c2ccccc2C(=O)O)n1,CHEMBL2366443; CHEMBL2366555,Acetolactate synthase,Bromus tectorum; Raphanus raphanistrum,2.0,4.0,7.64,8.07,8.72,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486326,CHEMBL2269037,Cc1cc(C)n2nc(S(=O)(=O)Nc3c(Br)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,1.0,8.06,8.06,8.06,Acetolactate synthase / ALS / AHAS,plant-wide,1
+694141,CHEMBL1231791,CCOC(=O)c1ccccc1S(=O)(=O)NC(=O)Nc1nc(Cl)cc(OC)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,2.0,7.97,8.035,8.1,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486325,CHEMBL2269036,Cc1cc(C)n2nc(S(=O)(=O)Nc3c(Cl)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,1.0,8.03,8.03,8.03,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496224,CHEMBL2289307,COc1cc(OC)nc(Oc2cccc(SC)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,8.01,8.01,8.01,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496261,CHEMBL2289344,COc1cc(OC)nc(Oc2cccc(Br)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.82,7.82,7.82,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486320,CHEMBL2269031,Cc1ccn2nc(S(=O)(=O)Nc3c(Br)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,1.0,7.72,7.72,7.72,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496243,CHEMBL2289326,COc1cc(OC)nc(Sc2cccc(SC)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.68,7.68,7.68,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496233,CHEMBL2289316,COc1cc(OC)nc(Sc2cccc(F)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.67,7.67,7.67,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496262,CHEMBL2289345,COc1cc(OC)nc(Oc2cccc(I)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.66,7.66,7.66,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496218,CHEMBL2289301,CCOc1cccc(Oc2nc(OC)cc(OC)n2)c1C(=O)O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.65,7.65,7.65,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496260,CHEMBL2289343,COc1cc(OC)nc(Oc2cccc(Cl)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.62,7.62,7.62,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496236,CHEMBL2289319,COc1cc(OC)nc(Sc2cccc(C)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.53,7.53,7.53,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486313,CHEMBL2269024,Cc1cc(C)n2nc(S(=O)(=O)Nc3cccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,1.0,7.49,7.49,7.49,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1475515,CHEMBL2251593,COc1cc(OC)nc(Sc2cccc(Cl)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.49,7.49,7.49,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486319,CHEMBL2269030,Cc1ccn2nc(S(=O)(=O)Nc3c(Cl)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,1.0,7.43,7.43,7.43,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496234,CHEMBL2289317,COc1cc(OC)nc(Sc2cccc(Br)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.42,7.42,7.42,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496217,CHEMBL2289300,COc1cc(OC)nc(Oc2cccc(OC)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.36,7.36,7.36,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496231,CHEMBL2289314,COc1cc(OC)nc([S+]([O-])c2cccc(Cl)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.36,7.36,7.36,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496259,CHEMBL2289342,COc1cc(OC)nc(Oc2cccc(F)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.3,7.3,7.3,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486314,CHEMBL2269025,Cc1ccn2nc(S(=O)(=O)Nc3c(C#N)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,1.0,7.19,7.19,7.19,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496222,CHEMBL2289305,COc1cc(OC)nc(Oc2cccc(OC(F)F)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.19,7.19,7.19,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496238,CHEMBL2289321,COc1cc(OC)nc(Sc2cccc(C(C)=O)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.14,7.14,7.14,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496239,CHEMBL2289322,COc1cc(OC)nc(Sc2cccc(OC)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.05,7.05,7.05,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496235,CHEMBL2289318,COc1cc(OC)nc(Sc2cccc(I)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.99,6.99,6.99,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496266,CHEMBL2289349,COc1cc(OC)nc(Oc2cccc(C(F)(F)F)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.96,6.96,6.96,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496263,CHEMBL2289346,COc1cc(OC)nc(Oc2cccc(C)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.89,6.89,6.89,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496232,CHEMBL2289315,COc1cc(OC)nc(Cc2cccc(Cl)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.74,6.74,6.74,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496240,CHEMBL2289323,CCOc1cccc(Sc2nc(OC)cc(OC)n2)c1C(=O)O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.7,6.7,6.7,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1495974,CHEMBL2289060,COc1cc(OC)nc(Sc2cccc([N+](=O)[O-])c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.69,6.69,6.69,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1495973,CHEMBL2289059,CCSc1cccc(Sc2nc(OC)cc(OC)n2)c1C(=O)O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.67,6.67,6.67,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496227,CHEMBL2289310,COc1cc(OC)nc(Oc2cccc([N+](=O)[O-])c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.64,6.64,6.64,Acetolactate synthase / ALS / AHAS,plant-wide,1
+692130,CHEMBL1229780,COC(=O)c1ccccc1S(=O)(=O)NC(=O)N(C)c1nc(C)nc(OC)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.6,6.6,6.6,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496264,CHEMBL2289347,CCc1cccc(Oc2nc(OC)cc(OC)n2)c1C(=O)O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.57,6.57,6.57,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486324,CHEMBL2269035,Cc1cc(C)n2nc(S(=O)(=O)Nc3c(F)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,2.0,4.83,6.47,8.11,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1486318,CHEMBL2269029,Cc1ccn2nc(S(=O)(=O)Nc3c(F)ccc4cccnc34)nc2n1,CHEMBL2366415,Acetolactate synthase,Nicotiana tabacum,1.0,2.0,4.78,6.275,7.77,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496241,CHEMBL2289324,CCCOc1cccc(Sc2nc(OC)cc(OC)n2)c1C(=O)O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.14,6.14,6.14,Acetolactate synthase / ALS / AHAS,plant-wide,1
+813555,CHEMBL1389671,Cc1ccn2nc(S(=O)(=O)Nc3c(F)cccc3F)nc2n1,CHEMBL2366415; CHEMBL2366443; CHEMBL4263,"Acetolactate synthase; Acetolactate synthase, chloroplastic",Arabidopsis thaliana; Nicotiana tabacum; Raphanus raphanistrum,3.0,5.0,5.78,6.03,7.5,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1496237,CHEMBL2289320,COc1cc(OC)nc(Sc2cccc(C(F)(F)F)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.02,6.02,6.02,Acetolactate synthase / ALS / AHAS,plant-wide,1
+1475873,CHEMBL2251948,COC(=O)c1cccc(Cl)c1NS(=O)(=O)c1nc2c(Cl)c(C)nc(C)n2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.89,5.89,5.89,Acetolactate synthase / ALS / AHAS,plant-wide,0
+692071,CHEMBL1229721,COc1nc(C)nc(NC(=O)NS(=O)(=O)c2ccccc2Cl)n1,CHEMBL2366443; CHEMBL2366523,Acetolactate synthase,Lolium rigidum; Raphanus raphanistrum,2.0,16.0,4.73,5.88,8.15,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1243971,CHEMBL1903400,CCc1cnc(C2=NC(C)(C(C)C)C(=O)N2)c(C(=O)O)c1,CHEMBL2366443,Acetolactate synthase,Raphanus raphanistrum,1.0,2.0,5.87,5.87,5.87,Acetolactate synthase / ALS / AHAS,plant-wide,0
+692348,CHEMBL1229998,COC(=O)c1ccccc1S(=O)(=O)NC(=O)Nc1nccc(C)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,2.0,5.07,5.825,6.58,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475884,CHEMBL2251959,COC(=O)c1cccc(Cl)c1NS(=O)(=O)c1nc2nc(OC)ccn2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.79,5.79,5.79,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1495976,CHEMBL2289062,COC(=O)c1cccc(Oc2nc(OC)cc(OC)n2)c1C(=O)O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.64,5.64,5.64,Acetolactate synthase / ALS / AHAS,plant-wide,0
+871764,CHEMBL1447880,CC(C)C1(C)N=C(c2nc3ccccc3cc2C(=O)O)NC1=O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.52,5.52,5.52,Acetolactate synthase / ALS / AHAS,plant-wide,0
+692092,CHEMBL1229742,CC(C)[C@@]1(C)N=C(c2nc3ccccc3cc2C(=O)O)NC1=O,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.52,5.52,5.52,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1221599,CHEMBL1881028,COCc1cnc(C2=NC(C)(C(C)C)C(=O)N2)c(C(=O)O)c1,CHEMBL2366443,Acetolactate synthase,Raphanus raphanistrum,1.0,2.0,5.32,5.32,5.32,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475875,CHEMBL2251950,Cc1nc(C(F)(F)F)cc2nc(S(=O)(=O)Nc3c(Cl)cccc3Cl)nn12,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.3,5.3,5.3,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1464295,CHEMBL2230130,c1ccc(SSc2nc[nH]n2)cc1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,2.0,4.61,5.19,5.77,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1044851,CHEMBL1621900,CC(C)C1(C)N=C(c2ncccc2C(=O)O)NC1=O,CHEMBL2366443,Acetolactate synthase,Raphanus raphanistrum,1.0,2.0,5.17,5.17,5.17,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475878,CHEMBL2251953,Cc1cc2nc(S(=O)(=O)Nc3cc(Cl)ccc3C)nn2c(C)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.11,5.11,5.11,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1464296,CHEMBL2230131,Cc1ccc(SSc2nc[nH]n2)cc1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,2.0,4.59,4.96,5.33,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1464149,CHEMBL2229985,Cc1nc(SSc2ccccc2[N+](=O)[O-])n[nH]1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,2.0,4.57,4.91,5.25,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1496242,CHEMBL2289325,COc1cc(OC)nc(Sc2cccc(OC(C)C)c2C(=O)O)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.88,4.88,4.88,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475863,CHEMBL2251938,COc1ccn2nc(S(=O)(=O)Nc3cccc(Cl)c3Cl)nc2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.83,4.83,4.83,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475880,CHEMBL2251955,COc1ccn2nc(S(=O)(=O)Nc3c(F)cccc3F)nc2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.73,4.73,4.73,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475864,CHEMBL2251939,COc1ccn2nc(S(=O)(=O)Nc3ccccc3Br)nc2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.65,4.65,4.65,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475883,CHEMBL2251958,COc1ccn2nc(S(=O)(=O)Nc3ccccc3F)nc2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.59,4.59,4.59,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475868,CHEMBL2251943,Cc1nc(C)n2nc(S(=O)(=O)Nc3ccccc3F)nc2c1Cl,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.59,4.59,4.59,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475872,CHEMBL2251947,Cc1cc2nc(S(=O)(=O)Nc3ccccc3F)nn2c(C)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.56,4.56,4.56,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475879,CHEMBL2251954,Cc1cc2nc(S(=O)(=O)Nc3cc(F)ccc3F)nn2c(C)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.55,4.55,4.55,Acetolactate synthase / ALS / AHAS,plant-wide,0
+90354,CHEMBL60580,Cc1cc(C)nc(NS(=O)(=O)c2cc(Cl)ccc2Cl)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.48,4.48,4.48,Acetolactate synthase / ALS / AHAS,plant-wide,0
+90357,CHEMBL300344,Cc1ccnc(NS(=O)(=O)c2ccc(F)cc2)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.41,4.41,4.41,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1477175,CHEMBL2253237,CO/N=C(/C)c1cccc(Oc2nc(OC)cc(OC)n2)c1C(=O)OC,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.31,4.31,4.31,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475882,CHEMBL2251957,COc1ccn2nc(S(=O)(=O)Nc3cc(F)ccc3F)nc2n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.27,4.27,4.27,Acetolactate synthase / ALS / AHAS,plant-wide,0
+90356,CHEMBL300343,Cc1ccnc(NS(=O)(=O)c2ccc(Br)cc2)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.23,4.23,4.23,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1475867,CHEMBL2251942,Cc1nc(C(F)(F)F)cc2nc(S(=O)(=O)Nc3c(F)cccc3F)nn12,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.15,4.15,4.15,Acetolactate synthase / ALS / AHAS,plant-wide,0
+90215,CHEMBL294209,O=S(=O)(Nc1nccs1)c1cc(Cl)ccc1Cl,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.07,4.07,4.07,Acetolactate synthase / ALS / AHAS,plant-wide,0
+1494924,CHEMBL2288020,COc1cc(OC)n2nc(S(=O)(=O)Nc3c(Cl)ccc(C)c3Cl)nc2n1,CHEMBL2366443,Acetolactate synthase,Raphanus raphanistrum,1.0,1.0,4.03,4.03,4.03,Acetolactate synthase / ALS / AHAS,plant-wide,0
+89977,CHEMBL59112,Cc1ccnc(NS(=O)(=O)c2cc(Cl)ccc2Cl)n1,CHEMBL4263,"Acetolactate synthase, chloroplastic",Arabidopsis thaliana,1.0,1.0,4.01,4.01,4.01,Acetolactate synthase / ALS / AHAS,plant-wide,0
+(71 rows),,,,,,,,,,,Acetolactate synthase / ALS / AHAS,plant-wide,0

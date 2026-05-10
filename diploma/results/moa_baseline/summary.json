@@ -1,0 +1,98 @@
+{
+  "best_model": "soft_voting_ensemble",
+  "best_feature_set": "morgan",
+  "test_metrics": {
+    "accuracy": 0.9122807017543859,
+    "macro_f1": 0.8268957039337473,
+    "balanced_accuracy": 0.8374999999999999,
+    "mcc": 0.9042349205816569,
+    "top2_accuracy": 0.9649122807017544,
+    "top3_accuracy": 0.9649122807017544
+  },
+  "scaffold_split_metrics": {
+    "accuracy_mean": 0.6935429134483465,
+    "macro_f1_mean": 0.6120016125851367,
+    "balanced_accuracy_mean": 0.7184022976074258,
+    "mcc_mean": 0.6788789359651346,
+    "top2_accuracy_mean": 0.7596753920610975,
+    "top3_accuracy_mean": 0.7932737424777633,
+    "accuracy_std": 0.1511104852573292,
+    "macro_f1_std": 0.1642982730909504,
+    "balanced_accuracy_std": 0.12947122580801354,
+    "mcc_std": 0.14364658592237065,
+    "top2_accuracy_std": 0.13758383237977428,
+    "top3_accuracy_std": 0.11724365562583046
+  },
+  "stratified_scaffold_split_metrics": {
+    "accuracy_mean": 0.7792144083408081,
+    "macro_f1_mean": 0.6823230869159257,
+    "balanced_accuracy_mean": 0.7370944822373394,
+    "mcc_mean": 0.7619564666953258,
+    "top2_accuracy_mean": 0.8389316474253252,
+    "top3_accuracy_mean": 0.862156404617922,
+    "accuracy_std": 0.09635097134249349,
+    "macro_f1_std": 0.12902617803968439,
+    "balanced_accuracy_std": 0.10608284465991025,
+    "mcc_std": 0.09628488556725467,
+    "top2_accuracy_std": 0.11117255200609007,
+    "top3_accuracy_std": 0.10531181847030113
+  },
+  "filtered_stratified_scaffold_split_metrics": {
+    "accuracy_mean": 0.8371224343196031,
+    "macro_f1_mean": 0.80799843335465,
+    "balanced_accuracy_mean": 0.8431305114638448,
+    "mcc_mean": 0.8203856770432372,
+    "top2_accuracy_mean": 0.9069029016147316,
+    "top3_accuracy_mean": 0.930613046542268,
+    "accuracy_std": 0.09760267608042973,
+    "macro_f1_std": 0.08491799422419649,
+    "balanced_accuracy_std": 0.060424078341557524,
+    "mcc_std": 0.09141002608352802,
+    "top2_accuracy_std": 0.08795258056101088,
+    "top3_accuracy_std": 0.0691390781805516
+  },
+  "filtered_scaffold_validation_filter": {
+    "min_molecules_per_class": 10,
+    "min_scaffolds_per_class": 5,
+    "kept_classes": [
+      "B",
+      "K3",
+      "A",
+      "E",
+      "C1",
+      "F2",
+      "C2",
+      "O",
+      "N"
+    ],
+    "excluded_classes": [
+      "F1",
+      "L",
+      "K1",
+      "C3",
+      "D",
+      "K2",
+      "M"
+    ],
+    "kept_molecules": 262,
+    "total_molecules": 314
+  },
+  "class_distribution": {
+    "B": 57,
+    "C1": 42,
+    "K3": 29,
+    "C2": 29,
+    "E": 28,
+    "O": 24,
+    "A": 21,
+    "K1": 18,
+    "N": 18,
+    "F2": 14,
+    "F1": 7,
+    "K2": 6,
+    "L": 6,
+    "M": 6,
+    "C3": 5,
+    "D": 4
+  }
+}

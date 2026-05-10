@@ -1,0 +1,96 @@
+molregno,molecule_chembl_id,canonical_smiles,target_chembl_id,source_target_names,source_organisms,n_source_targets,n_measurements,min_pchembl,median_pchembl,max_pchembl,target_name,target_organism,is_active_pchembl6
+444503,CHEMBL463021,C=CC/C=C\C/C=C\CCCCCCCC1=C(O)C(=O)C=C(OC)C1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,7.19,7.19,7.19,Photosystem II protein D1,plant-wide,1
+1487892,CHEMBL2270588,CC(C)C1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,7.0,7.165,7.51,Photosystem II protein D1,plant-wide,1
+946346,CHEMBL1522462,O=c1[nH]c2c(c(=O)n1C1CCCCC1)CCC2,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,7.1,7.1,7.1,Photosystem II protein D1,plant-wide,1
+1487890,CHEMBL2270586,CCC(CC)C1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.3,7.06,7.38,Photosystem II protein D1,plant-wide,1
+1486364,CHEMBL2269075,CCCCCCCCCCCCCC1=C(O)C(=O)C=C(OC)C1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.99,6.99,6.99,Photosystem II protein D1,plant-wide,1
+1486366,CHEMBL2269077,CCC/C=C\C/C=C\CCCCCCCC1=C(O)C(=O)C=C(OC)C1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.98,6.98,6.98,Photosystem II protein D1,plant-wide,1
+1487891,CHEMBL2270587,CC(C)(C)C1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.53,6.97,7.47,Photosystem II protein D1,plant-wide,1
+1476530,CHEMBL2252598,CN(C)c1nc(=O)n(C2CCCCC2)c(=O)n1C,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.96,6.96,6.96,Photosystem II protein D1,plant-wide,1
+1486365,CHEMBL2269076,CCCCCC/C=C\CCCCCCCC1=C(O)C(=O)C=C(OC)C1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.96,6.96,6.96,Photosystem II protein D1,plant-wide,1
+1487664,CHEMBL2270362,CCC(C)(C)C1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.61,6.92,7.26,Photosystem II protein D1,plant-wide,1
+1487663,CHEMBL2270361,O=C1C(=O)c2c(nc3ccccn23)C(Br)=C1C1CCCCC1,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.22,6.75,7.28,Photosystem II protein D1,plant-wide,1
+1476659,CHEMBL2252726,Cc1cc2[nH]c(=O)s/c(=N/C3CCCCC3)n2n1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.68,6.68,6.68,Photosystem II protein D1,plant-wide,1
+1487658,CHEMBL2270356,CCCC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.26,6.67,6.7,Photosystem II protein D1,plant-wide,1
+1487660,CHEMBL2270358,CC(C)CC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.15,6.665,6.95,Photosystem II protein D1,plant-wide,1
+1487657,CHEMBL2270355,CC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,6.62,6.62,6.62,Photosystem II protein D1,plant-wide,1
+1487661,CHEMBL2270359,CCCCCCCC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,6.26,6.61,7.3,Photosystem II protein D1,plant-wide,1
+1476535,CHEMBL2252603,Cc1cc2[nH]c(=O)n(C3CCCCC3)c(=O)n2n1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.5,6.5,6.5,Photosystem II protein D1,plant-wide,1
+1487656,CHEMBL2270354,CCCCCCC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,6.44,6.44,6.44,Photosystem II protein D1,plant-wide,1
+1487655,CHEMBL2270353,CCCCCC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,6.4,6.4,6.4,Photosystem II protein D1,plant-wide,1
+1487654,CHEMBL2270352,O=C1C(=O)c2c(nc3ccccn23)C(Br)=C1Br,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,6.36,6.36,6.36,Photosystem II protein D1,plant-wide,1
+1487653,CHEMBL2270351,CCCCC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,6.33,6.33,6.33,Photosystem II protein D1,plant-wide,1
+1475513,CHEMBL2251591,CC(C)c1ccc(NC(=O)N(C)C)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.5,6.25,7.0,Photosystem II protein D1,plant-wide,1
+1476538,CHEMBL2252606,CCCC/N=c1/sc(=O)[nH]c2cc(C)nn12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,6.24,6.24,6.24,Photosystem II protein D1,plant-wide,1
+1476529,CHEMBL2252597,S=c1sc(NC2CCCCC2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,6.19,6.19,6.19,Photosystem II protein D1,plant-wide,1
+16509,CHEMBL278489,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,4.0,5.72,6.185,7.3,Photosystem II protein D1,plant-wide,1
+1487659,CHEMBL2270357,CCC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,5.92,6.125,6.7,Photosystem II protein D1,plant-wide,1
+1487662,CHEMBL2270360,CCCC(CCC)C1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,6.0,5.32,6.075,6.8,Photosystem II protein D1,plant-wide,1
+1488317,CHEMBL2271008,CN(C)C(=O)Nc1ccc(I)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.3,6.05,6.8,Photosystem II protein D1,plant-wide,1
+1488318,CHEMBL2271009,CN(C)C(=O)Nc1ccc(Br)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.3,5.95,6.6,Photosystem II protein D1,plant-wide,0
+1487652,CHEMBL2270350,CCOC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,5.92,5.92,5.92,Photosystem II protein D1,plant-wide,0
+453517,CHEMBL467623,CN(C)C(=O)Nc1ccc(Cl)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.3,5.85,6.4,Photosystem II protein D1,plant-wide,0
+1488321,CHEMBL2271012,CN(C)C(=O)Nc1cccc(Cl)c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.3,5.85,6.4,Photosystem II protein D1,plant-wide,0
+1488329,CHEMBL2271020,CN(C)C(=O)Nc1ccc(C(F)(F)F)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.2,5.8,6.4,Photosystem II protein D1,plant-wide,0
+1487651,CHEMBL2270349,CCCCOC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,5.77,5.77,5.77,Photosystem II protein D1,plant-wide,0
+993810,CHEMBL1569926,CN(C)C(=O)Nc1cccc(C(F)(F)F)c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.1,5.75,6.4,Photosystem II protein D1,plant-wide,0
+1487896,CHEMBL2270592,O=C1C(=O)c2c(nc3ccccn23)C(Br)=C1c1ccccc1,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,5.72,5.72,5.72,Photosystem II protein D1,plant-wide,0
+1487895,CHEMBL2270591,O=C1C(=O)c2c(nc3ccccn23)C(Br)=C1CC(F)(F)F,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,5.62,5.62,5.62,Photosystem II protein D1,plant-wide,0
+1488320,CHEMBL2271011,CN(C)C(=O)Nc1cccc(F)c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,5.1,5.6,6.1,Photosystem II protein D1,plant-wide,0
+1476531,CHEMBL2252599,CCC(C)n1c(=O)[nH]c2cc(C)nn2c1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.58,5.58,5.58,Photosystem II protein D1,plant-wide,0
+1476527,CHEMBL2252595,CCCCNc1nc2[nH]ncc2c(=S)s1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,5.57,5.57,5.57,Photosystem II protein D1,plant-wide,0
+1476521,CHEMBL2252589,FC(F)(F)c1cccc(Nc2nc3[nH]ncc3c(=S)s2)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,5.56,5.56,5.56,Photosystem II protein D1,plant-wide,0
+1488326,CHEMBL2271017,CN(C)C(=O)Nc1ccc(F)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.8,5.55,6.3,Photosystem II protein D1,plant-wide,0
+1476528,CHEMBL2252596,S=c1sc(NCc2ccccc2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,5.55,5.55,5.55,Photosystem II protein D1,plant-wide,0
+1476537,CHEMBL2252605,CC/N=c1/sc(=O)[nH]c2cc(C)nn12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.54,5.54,5.54,Photosystem II protein D1,plant-wide,0
+1487894,CHEMBL2270590,CCCOC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,5.52,5.52,5.52,Photosystem II protein D1,plant-wide,0
+1488327,CHEMBL2271018,Cc1ccc(NC(=O)N(C)C)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.7,5.45,6.2,Photosystem II protein D1,plant-wide,0
+1488328,CHEMBL2271019,COc1ccc(NC(=O)N(C)C)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.7,5.35,6.0,Photosystem II protein D1,plant-wide,0
+601367,CHEMBL602140,CCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.31,5.31,5.31,Photosystem II protein D1,plant-wide,0
+123424,CHEMBL306967,Cc1cccc(NC(=O)N(C)C)c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.7,5.3,5.9,Photosystem II protein D1,plant-wide,0
+601294,CHEMBL611390,CCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.28,5.28,5.28,Photosystem II protein D1,plant-wide,0
+601293,CHEMBL600467,CCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.27,5.27,5.27,Photosystem II protein D1,plant-wide,0
+1476522,CHEMBL2252590,S=c1sc(Nc2ccc(Br)cc2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,5.22,5.22,5.22,Photosystem II protein D1,plant-wide,0
+601595,CHEMBL601851,CCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.2,5.2,5.2,Photosystem II protein D1,plant-wide,0
+601594,CHEMBL601636,CCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.2,5.2,5.2,Photosystem II protein D1,plant-wide,0
+1487893,CHEMBL2270589,CC(C)(C)CC1=C(Br)c2nc3ccccn3c2C(=O)C1=O,CHEMBL2268003,Photosystem II protein D1,Chlamydomonas reinhardtii,1.0,1.0,5.19,5.19,5.19,Photosystem II protein D1,plant-wide,0
+1476533,CHEMBL2252601,CCCCn1c(=O)[nH]c2cc(C)nn2c1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.18,5.18,5.18,Photosystem II protein D1,plant-wide,0
+601673,CHEMBL602056,CCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.15,5.15,5.15,Photosystem II protein D1,plant-wide,0
+916582,CHEMBL1492698,CN(C)C(=O)Nc1ccccc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.7,5.15,5.6,Photosystem II protein D1,plant-wide,0
+601674,CHEMBL604133,CCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.13,5.13,5.13,Photosystem II protein D1,plant-wide,0
+601675,CHEMBL601853,CCCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.1,5.1,5.1,Photosystem II protein D1,plant-wide,0
+601676,CHEMBL602055,CCCCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.08,5.08,5.08,Photosystem II protein D1,plant-wide,0
+1488316,CHEMBL2271007,CN(C)C(=O)Nc1ccc(C#N)cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.1,5.05,6.0,Photosystem II protein D1,plant-wide,0
+1494409,CHEMBL2287510,CCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.02,5.02,5.02,Photosystem II protein D1,plant-wide,0
+601592,CHEMBL601242,CCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.01,5.01,5.01,Photosystem II protein D1,plant-wide,0
+601368,CHEMBL611667,CCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,5.0,5.0,5.0,Photosystem II protein D1,plant-wide,0
+601749,CHEMBL598736,CCCCCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)cc1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.98,4.98,4.98,Photosystem II protein D1,plant-wide,0
+1476519,CHEMBL2252587,O=c1sc(NCc2ccccc2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.97,4.97,4.97,Photosystem II protein D1,plant-wide,0
+1476526,CHEMBL2252594,CCNc1nc2[nH]ncc2c(=S)s1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.97,4.97,4.97,Photosystem II protein D1,plant-wide,0
+1488330,CHEMBL2271021,CN(C)C(=O)Nc1ccc([N+](=O)[O-])cc1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.3,4.95,5.6,Photosystem II protein D1,plant-wide,0
+601292,CHEMBL599560,CCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.87,4.87,4.87,Photosystem II protein D1,plant-wide,0
+1476524,CHEMBL2252592,S=c1sc(Nc2cccc(Cl)c2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.82,4.82,4.82,Photosystem II protein D1,plant-wide,0
+601291,CHEMBL599559,CCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.81,4.81,4.81,Photosystem II protein D1,plant-wide,0
+601369,CHEMBL597704,CCCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.81,4.81,4.81,Photosystem II protein D1,plant-wide,0
+1488323,CHEMBL2271014,CN(C)C(=O)Nc1cccc([N+](=O)[O-])c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.3,4.8,5.3,Photosystem II protein D1,plant-wide,0
+601370,CHEMBL597910,CCCCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.8,4.8,4.8,Photosystem II protein D1,plant-wide,0
+1476658,CHEMBL2252725,Cc1cc2[nH]c(=O)s/c(=N/Cc3ccccc3)n2n1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.75,4.75,4.75,Photosystem II protein D1,plant-wide,0
+1488322,CHEMBL2271013,COc1cccc(NC(=O)N(C)C)c1,CHEMBL2366463; CHEMBL2366481,Photosystem II protein D1,Marchantia polymorpha; Spinacia oleracea,2.0,2.0,4.3,4.75,5.2,Photosystem II protein D1,plant-wide,0
+601439,CHEMBL604950,CCCCCCCCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1cccc(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.74,4.74,4.74,Photosystem II protein D1,plant-wide,0
+1488324,CHEMBL2271015,CN(C)C(=O)Nc1cccc(C#N)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.7,4.7,4.7,Photosystem II protein D1,plant-wide,0
+1476523,CHEMBL2252591,S=c1sc(Nc2ccc(Cl)cc2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.67,4.67,4.67,Photosystem II protein D1,plant-wide,0
+1476512,CHEMBL2252580,O=c1sc(Nc2ccc(Br)cc2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.54,4.54,4.54,Photosystem II protein D1,plant-wide,0
+1476532,CHEMBL2252600,CCn1c(=O)[nH]c2cc(C)nn2c1=O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.5,4.5,4.5,Photosystem II protein D1,plant-wide,0
+1476511,CHEMBL2252579,O=c1sc(Nc2cccc(C(F)(F)F)c2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.48,4.48,4.48,Photosystem II protein D1,plant-wide,0
+1476513,CHEMBL2252581,O=c1sc(Nc2ccc(Cl)cc2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.42,4.42,4.42,Photosystem II protein D1,plant-wide,0
+1476534,CHEMBL2252602,Cc1cc2[nH]c(=O)n(Cc3ccccc3)c(=O)n2n1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.38,4.38,4.38,Photosystem II protein D1,plant-wide,0
+1476525,CHEMBL2252593,S=c1sc(Nc2ccccc2Cl)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.37,4.37,4.37,Photosystem II protein D1,plant-wide,0
+1476514,CHEMBL2252582,O=c1sc(Nc2cccc(Cl)c2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.32,4.32,4.32,Photosystem II protein D1,plant-wide,0
+1476515,CHEMBL2252583,O=c1sc(Nc2ccccc2Cl)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.32,4.32,4.32,Photosystem II protein D1,plant-wide,0
+1494410,CHEMBL2287511,CCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)c(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.25,4.25,4.25,Photosystem II protein D1,plant-wide,0
+1476520,CHEMBL2252588,O=c1sc(NC2CCCCC2)nc2[nH]ncc12,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.18,4.18,4.18,Photosystem II protein D1,plant-wide,0
+601440,CHEMBL600988,CCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)c(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.08,4.08,4.08,Photosystem II protein D1,plant-wide,0
+1476866,CHEMBL2252931,CC(C)N(C(=O)SC/C(Cl)=C/Cl)C(C)C,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.0,4.06,4.12,Photosystem II protein D1,plant-wide,0
+1476210,CHEMBL2252281,Cc1onc(C(=O)NC(C)(C)C)c1C(=O)O,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,2.0,4.0,4.0,4.0,Photosystem II protein D1,plant-wide,0
+601442,CHEMBL601201,CCCCCNC(=O)Oc1ccc(Cl)cc1C(=O)Nc1ccc(Cl)c(Cl)c1,CHEMBL2366481,Photosystem II protein D1,Spinacia oleracea,1.0,1.0,4.0,4.0,4.0,Photosystem II protein D1,plant-wide,0
+(94 rows),,,,,,,,,,,Photosystem II protein D1,plant-wide,0

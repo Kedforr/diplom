@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+openpyxl
+matplotlib
+seaborn
+rdkit
+xgboost

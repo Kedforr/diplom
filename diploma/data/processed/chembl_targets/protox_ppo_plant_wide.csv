@@ -1,0 +1,166 @@
+molregno,molecule_chembl_id,canonical_smiles,target_chembl_id,source_target_names,source_organisms,n_source_targets,n_measurements,min_pchembl,median_pchembl,max_pchembl,target_name,target_organism,is_active_pchembl6
+1487029,CHEMBL2269733,C#CCOc1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,3.0,9.1,9.4,9.4,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1494005,CHEMBL2287110,C#CC(C)Oc1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,9.0,9.0,9.0,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487046,CHEMBL2269750,CC(C)OC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,4.0,8.7,9.0,9.0,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493776,CHEMBL2286884,C#CCOc1cc(-n2nc3c(c2Cl)CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,9.0,9.0,9.0,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1238201,CHEMBL1897630,CCCCCOC(=O)COc1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.96,8.96,8.96,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486212,CHEMBL2268924,CC(C)Oc1cc(-n2c(=S)n3n(c2=S)CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.92,8.92,8.92,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493779,CHEMBL2286887,C#CCN1C(=O)COc2ccc(N3C(=O)C4=C(CCCC4)C3=O)cc21,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,2.0,8.8,8.9,9.0,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487037,CHEMBL2269741,CC(C)OC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,3.0,8.1,8.86,8.9,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487030,CHEMBL2269734,C#CCOc1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,4.0,8.5,8.72,8.74,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487045,CHEMBL2269749,CCCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.66,8.66,8.66,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487031,CHEMBL2269735,COC(=O)c1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-],CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.66,8.66,8.66,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487049,CHEMBL2269753,CCC(C)OC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.6,8.6,8.6,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487040,CHEMBL2269744,CCC(C)OC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.58,8.58,8.58,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1490158,CHEMBL2272831,C#CCOc1cc(-n2nc(C)c([N+](=O)[O-])c2C)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.58,8.58,8.58,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1490147,CHEMBL2272820,Fc1cc(Cl)c(OC(F)F)cc1-n1nc2c(c1Cl)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.55,8.55,8.55,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1405557,CHEMBL2133606,C#CCN1C(=O)COc2cc(F)c(N3C(=O)C4=C(CCCC4)C3=O)cc21,CHEMBL2242731; CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,3.0,3.0,8.4,8.49,8.5,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487044,CHEMBL2269748,CCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.43,8.43,8.43,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487036,CHEMBL2269740,CCCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.41,8.41,8.41,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487032,CHEMBL2269736,O=C1C2=C(CCCC2)C(=O)N1c1ccc(Cl)cc1F,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,3.0,8.3,8.4,8.43,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487035,CHEMBL2269739,CCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.38,8.38,8.38,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495148,CHEMBL2288242,C#C[C@H](C)Oc1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366479,"Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana,1.0,1.0,8.38,8.38,8.38,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487048,CHEMBL2269752,CC(C)COC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.32,8.32,8.32,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487039,CHEMBL2269743,CC(C)COC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.31,8.31,8.31,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486774,CHEMBL2269481,CC(C)=C1OC(=O)N(c2cc(OC3CCCC3)c(Cl)cc2F)C1=O,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.28,8.28,8.28,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486222,CHEMBL2268934,S=c1n(-c2ccc(Cl)cc2)c(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.17,8.17,8.17,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486223,CHEMBL2268935,S=c1n(-c2ccc(Br)cc2)c(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,3.0,8.0,8.14,8.14,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486210,CHEMBL2268922,Fc1cc(Cl)ccc1-n1c(=S)n2n(c1=S)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.14,8.14,8.14,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487051,CHEMBL2269755,CCCCCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.12,8.12,8.12,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1211971,CHEMBL1871400,CCOc1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-],CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,3.0,8.1,8.1,8.73,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487038,CHEMBL2269742,CCCCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.05,8.05,8.05,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487043,CHEMBL2269747,COC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.05,8.05,8.05,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486211,CHEMBL2268923,C#CCOc1cc(-n2c(=S)n3n(c2=S)CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.05,8.05,8.05,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487047,CHEMBL2269751,CCCCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.04,8.04,8.04,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477398,CHEMBL2253458,C#CCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4CC=C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,8.02,8.02,8.02,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487034,CHEMBL2269738,COC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.95,7.95,7.95,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477396,CHEMBL2253456,C#CCOc1cc(-n2nnc3c(cnn3CC=C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.94,7.94,7.94,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486224,CHEMBL2268936,S=c1n(-c2ccc(OCc3ccc(Cl)cc3)cc2)c(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.92,7.92,7.92,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495696,CHEMBL2288785,O=c1n(-c2ccc(Br)cc2)c(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.89,7.89,7.89,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477400,CHEMBL2251237,C#CCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4CCC)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.87,7.87,7.87,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1489934,CHEMBL2272609,O=C1C2=C(CCCC2)C(=O)N1c1cc(OC2CCCC2)c(Cl)cc1F,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.86,7.86,7.86,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477278,CHEMBL2253339,C#CCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.85,7.85,7.85,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495147,CHEMBL2288241,C#C[C@@H](C)Oc1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366479,"Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.83,7.83,7.83,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477399,CHEMBL2253459,C=CCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4CC=C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.78,7.78,7.78,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477401,CHEMBL2253460,C=CCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4CCC)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.75,7.75,7.75,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487052,CHEMBL2269756,CCCCCCCCOC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.6,7.6,7.6,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487041,CHEMBL2269745,O=C1C2=C(CCCC2)C(=O)N1c1ccc(Cl)cc1,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,6.0,7.3,7.6,7.9,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1205383,CHEMBL1864812,COC(=O)CSc1cc(/N=c2\sc(=O)n3n2CCCC3)c(F)cc1Cl,CHEMBL2366479; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana; Zea mays,2.0,2.0,7.32,7.56,7.8,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487050,CHEMBL2269754,CC(C)(C)OC(=O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.55,7.55,7.55,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1225240,CHEMBL1884669,Cc1nn(-c2cc(NS(C)(=O)=O)c(Cl)cc2Cl)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,7.52,7.52,7.52,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1494019,CHEMBL2287124,S=c1n(-c2ccc(Br)cc2)c(=S)n2n1CCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,2.0,7.46,7.5,7.54,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477280,CHEMBL2253341,CCCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.37,7.37,7.37,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477279,CHEMBL2253340,C=CCN1C(=O)COc2cc(F)c(-n3nnc4c(cnn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.34,7.34,7.34,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495940,CHEMBL2289026,O=C1C2=C(CCCC2)C(=O)N1c1ccc(Br)cc1,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.3,7.3,7.3,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495942,CHEMBL2289028,O=c1n(-c2ccc(Br)cc2)c(=S)n2n1CCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.27,7.27,7.27,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493119,CHEMBL2286233,CCOC(=O)CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,7.22,7.22,7.22,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477397,CHEMBL2253457,C=CCOc1cc(-n2nnc3c(cnn3CC=C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.19,7.19,7.19,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477272,CHEMBL2253333,C#CCOc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.12,7.12,7.12,Protoporphyrinogen oxidase / PPO,plant-wide,1
+612261,CHEMBL1080648,CC(C)Oc1cc(-n2nc(C(C)(C)C)oc2=O)c(Cl)cc1Cl,CHEMBL2366479,"Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana,1.0,1.0,7.1,7.1,7.1,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1490179,CHEMBL2272852,CC(C)OC(=O)c1cc(N2C(=O)C3=C(CCCC3)S2(=O)=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.08,7.08,7.08,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1490148,CHEMBL2272821,N#Cc1cnn(-c2c(Cl)cc(C(F)(F)F)cc2Cl)c1N,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,7.07,7.07,7.07,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1494020,CHEMBL2287125,S=c1n(-c2ccc(Br)cc2)c(=S)n2n1CCCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,2.0,6.89,7.02,7.15,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1494010,CHEMBL2287115,Cn1c(=S)n(-c2ccc(Br)cc2)c(=S)n1C,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.96,6.96,6.96,Protoporphyrinogen oxidase / PPO,plant-wide,1
+371606,CHEMBL222440,O=C(O)c1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-],CHEMBL1926489; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, mitochondrial",Nicotiana tabacum; Zea mays,2.0,2.0,6.7,6.93,7.16,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486220,CHEMBL2268932,COC(=O)CSc1cc(/N=c2\sc(=S)n3n2CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.92,6.92,6.92,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495937,CHEMBL2289023,O=c1n(-c2ccc(Br)cc2)c(=S)n2n1CCCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.89,6.89,6.89,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486209,CHEMBL2268921,Cc1cc(Cl)ccc1-n1c(=S)n2n(c1=S)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.82,6.82,6.82,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493117,CHEMBL2286231,C=CCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.7,6.7,6.7,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486218,CHEMBL2268930,C#CCOc1cc(/N=c2\sc(=S)n3n2CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.69,6.69,6.69,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493118,CHEMBL2286232,CCCCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.68,6.68,6.68,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477264,CHEMBL2253325,Cn1ncc2c(=O)n(-c3cc(OCC#N)c(Cl)cc3F)nnc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.64,6.64,6.64,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477394,CHEMBL2253454,C#CCN1C(=O)COc2cc(F)c(-n3nnc4c(c(C)nn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.63,6.63,6.63,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493120,CHEMBL2286234,CCOC(=O)C(C)Sc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.62,6.62,6.62,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477260,CHEMBL2253321,CCCCOc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.61,6.61,6.61,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477263,CHEMBL2253324,C=C(Cl)COc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.58,6.58,6.58,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1494009,CHEMBL2287114,Cn1c(=O)n(-c2ccc(Br)cc2)c(=S)n1C,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.55,6.55,6.55,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477262,CHEMBL2253323,Cn1ncc2c(=O)n(-c3cc(OC/C=C/Cl)c(Cl)cc3F)nnc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.55,6.55,6.55,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493121,CHEMBL2286235,COC(=O)Sc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.54,6.54,6.54,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477259,CHEMBL2253320,CCOc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.53,6.53,6.53,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493116,CHEMBL2286230,CCCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.52,6.52,6.52,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495694,CHEMBL2288783,S=c1s/c(=N\c2ccc(Br)cc2)n2n1CCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.49,6.49,6.49,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477276,CHEMBL2253337,C#CCOc1cc(-n2nnc3c(c(C)nn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.49,6.49,6.49,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495695,CHEMBL2288784,O=c1n(-c2ccc(Br)cc2)c(=O)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.47,6.47,6.47,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1487033,CHEMBL2269737,O=C(O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.42,6.42,6.42,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477273,CHEMBL2253334,C=CCOc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.33,6.33,6.33,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477261,CHEMBL2253322,CCCCCOc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.32,6.32,6.32,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477274,CHEMBL2253335,CCOC(=O)Oc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.31,6.31,6.31,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493115,CHEMBL2286229,CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.29,6.29,6.29,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477395,CHEMBL2253455,C=CCN1C(=O)COc2cc(F)c(-n3nnc4c(c(C)nn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.28,6.28,6.28,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493355,CHEMBL2286467,CCOC(=O)Sc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,6.24,6.24,6.24,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477402,CHEMBL2253461,Cn1ncc2c(=O)n(-c3cc(O)c(Cl)cc3F)nnc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.23,6.23,6.23,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486219,CHEMBL2268931,CC(C)Oc1cc(/N=c2\sc(=S)n3n2CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.21,6.21,6.21,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1495943,CHEMBL2289029,O=c1n(-c2ccc(Br)cc2)c(=O)n2n1CCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.21,6.21,6.21,Protoporphyrinogen oxidase / PPO,plant-wide,1
+559183,CHEMBL561004,O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,CHEMBL2366479,"Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana,1.0,1.0,6.2,6.2,6.2,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486214,CHEMBL2268926,S=c1s/c(=N\c2ccc(Br)cc2)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,2.0,6.13,6.13,6.13,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477403,CHEMBL2253462,COc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.12,6.12,6.12,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477277,CHEMBL2253338,C=CCOc1cc(-n2nnc3c(c(C)nn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.1,6.1,6.1,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1477265,CHEMBL2253326,COCCOCOc1cc(-n2nnc3c(cnn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.09,6.09,6.09,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1486215,CHEMBL2268927,S=c1s/c(=N\c2ccc(OCc3ccc(Cl)cc3)cc2)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.09,6.09,6.09,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1494012,CHEMBL2287117,CCn1c(=O)n(-c2ccc(Br)cc2)c(=S)n1CC,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.08,6.08,6.08,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1489933,CHEMBL2272608,O=C1C2=C(CCCC2)S(=O)(=O)N1c1cc(OC2CCCC2)c(Cl)cc1F,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,6.07,6.07,6.07,Protoporphyrinogen oxidase / PPO,plant-wide,1
+1493356,CHEMBL2286468,COC(=O)CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(F)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.97,5.97,5.97,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486226,CHEMBL2268938,S=c1s/c(=N\c2ccc(Cl)cc2)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.96,5.96,5.96,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486217,CHEMBL2268929,Fc1cc(Cl)ccc1/N=c1\sc(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.96,5.96,5.96,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493104,CHEMBL2286218,Cc1nn(-c2cc3nc(SC(C)C(=O)O)sc3cc2F)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.92,5.92,5.92,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486498,CHEMBL2269208,CC(Cl)/C=C/C(=O)N(Cc1ccc(Cl)cc1)CC(C)C,CHEMBL2366479; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana; Zea mays,2.0,2.0,5.6,5.895,6.19,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494013,CHEMBL2287118,CCn1c(=S)n(-c2ccc(Br)cc2)c(=S)n1CC,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.86,5.86,5.86,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493114,CHEMBL2286228,CCOC(=O)CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.86,5.86,5.86,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493777,CHEMBL2286885,O=C1C2=C(CCCC2)C(=O)N1c1ccccc1,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,2.0,5.8,5.85,5.9,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493105,CHEMBL2286219,Cc1nn(-c2cc3nc(SCC(=O)O)sc3cc2F)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.82,5.82,5.82,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493103,CHEMBL2286217,Cc1nn(-c2cc3nc(SCCC(=O)O)sc3cc2F)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.78,5.78,5.78,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477281,CHEMBL2253342,C#CCN1C(=O)COc2cc(F)c(-n3nnc4c(c(C(F)(F)F)nn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.74,5.74,5.74,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1487042,CHEMBL2269746,O=C(O)c1cc(N2C(=O)C3=C(CCCC3)C2=O)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.73,5.73,5.73,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477275,CHEMBL2253336,C#CCOc1cc(-n2nnc3c(c(C(F)(F)F)nn3C)c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.71,5.71,5.71,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493107,CHEMBL2286221,CCCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.7,5.7,5.7,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1495936,CHEMBL2289022,O=c1n(-c2ccc(Br)cc2)c(=O)n2n1CCCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.6,5.6,5.6,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486459,CHEMBL2269169,CC(Cl)/C=C/C(=O)N(Cc1ccc(C(F)(F)F)cc1)CC(C)C,CHEMBL2366479; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana; Zea mays,2.0,2.0,5.3,5.585,5.87,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493778,CHEMBL2286886,O=C1C2=C(CCCC2)C(=O)N1c1ccccc1F,CHEMBL2366510; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase, chloroplastic",Oryza sativa subsp. japonica; Zea mays,2.0,2.0,5.5,5.55,5.6,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493109,CHEMBL2286223,CCCCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.53,5.53,5.53,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494016,CHEMBL2287121,Cn1c(=S)s/c(=N\c2ccc(Br)cc2)n1C,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.51,5.51,5.51,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493108,CHEMBL2286222,C=CCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.5,5.5,5.5,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486221,CHEMBL2268933,S=c1n(-c2ccccc2)c(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.49,5.49,5.49,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493113,CHEMBL2286227,CCOC(=O)C(C)Sc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.47,5.47,5.47,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1495941,CHEMBL2289027,O=c1s/c(=N\c2ccc(Br)cc2)n2n1CCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.44,5.44,5.44,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494015,CHEMBL2287120,Cn1c(=O)s/c(=N\c2ccc(Br)cc2)n1C,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.43,5.43,5.43,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477393,CHEMBL2253453,C=CCN1C(=O)COc2cc(F)c(-n3nnc4c(c(C(F)(F)F)nn4C)c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.41,5.41,5.41,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1489935,CHEMBL2272610,O=c1c2c([s+]([O-])n1-c1cc(OC3CCCC3)c(Cl)cc1F)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.4,5.4,5.4,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490180,CHEMBL2272853,O=C1C2=C(CCCC2)S(=O)(=O)N1c1ccc(Cl)cc1,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.4,5.4,5.4,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490185,CHEMBL2272858,CC(C)OC(=O)c1cc(-n2sc3c(c2=O)CCCC3)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.38,5.38,5.38,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494018,CHEMBL2287123,CCn1c(=S)s/c(=N\c2ccc(Br)cc2)n1CC,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.37,5.37,5.37,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1495939,CHEMBL2289025,S=c1s/c(=N\c2ccc(Br)cc2)n2n1CCCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.3,5.3,5.3,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1495938,CHEMBL2289024,O=c1s/c(=N\c2ccc(Br)cc2)n2n1CCCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.3,5.3,5.3,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1495935,CHEMBL2289021,O=c1s/c(=N\c2ccc(Br)cc2)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.3,5.3,5.3,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477268,CHEMBL2253329,C#CCN1C(=O)COc2cc(F)c(-n3nnc4nn(CC=C)cc4c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.27,5.27,5.27,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486458,CHEMBL2269168,CC(Cl)/C=C/C(=O)N(Cc1ccc(C#N)cc1)CC(C)C,CHEMBL2366479; CHEMBL2366512,"Protoporphyrinogen IX oxidase; Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana; Zea mays,2.0,2.0,4.2,5.21,6.22,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493100,CHEMBL2285679,Cc1nn(-c2cc3nc(SC(C)C(=O)O)sc3cc2Cl)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.17,5.17,5.17,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490178,CHEMBL2272851,CC(C)OC(=O)c1cc(-n2c(=O)c3c([s+]2[O-])CCCC3)ccc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.14,5.14,5.14,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490184,CHEMBL2272857,CC(C)OC(=O)c1cc(-n2sc3c(c2=O)CCCC3)c(F)cc1Cl,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.13,5.13,5.13,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490183,CHEMBL2272856,O=c1c2c(sn1-c1cc(OC3CCCC3)c(Cl)cc1F)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.13,5.13,5.13,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486216,CHEMBL2268928,Cc1cc(Cl)ccc1/N=c1\sc(=S)n2n1CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.12,5.12,5.12,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493101,CHEMBL2286215,CCOC(=O)CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Br)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,5.1,5.1,5.1,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486462,CHEMBL2269172,CC(Cl)/C=C/C(=O)N(Cc1ccc(S(C)(=O)=O)cc1)CC(C)C,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.06,5.06,5.06,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494017,CHEMBL2287122,CCn1c(=O)s/c(=N\c2ccc(Br)cc2)n1CC,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.06,5.06,5.06,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477271,CHEMBL2253332,C=CCN1C(=O)COc2cc(F)c(-n3nnc4nn(CCC)cc4c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.04,5.04,5.04,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490186,CHEMBL2272859,O=c1c2c(sn1-c1ccc(C(F)(F)F)cc1Cl)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.02,5.02,5.02,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1486228,CHEMBL2268940,CC(Br)/C=C/C(=O)N(Cc1ccc(Cl)cc1)CC(C)C,CHEMBL2366479,"Protoporphyrinogen oxidase 1, chloroplastic",Arabidopsis thaliana,1.0,1.0,5.0,5.0,5.0,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477270,CHEMBL2253331,C#CCN1C(=O)COc2cc(F)c(-n3nnc4nn(CCC)cc4c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,5.0,5.0,5.0,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493099,CHEMBL2286214,Cc1nn(-c2cc3nc(SCC(=O)O)sc3cc2Cl)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,4.99,4.99,4.99,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490181,CHEMBL2272854,O=c1c2c([s+]([O-])n1-c1ccc(Cl)cc1)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.97,4.97,4.97,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490188,CHEMBL2272861,O=c1c2c(sn1-c1ccc([N+](=O)[O-])cc1)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.96,4.96,4.96,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490189,CHEMBL2272862,O=c1c2c(sn1-c1ccc(Cl)cc1F)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.94,4.94,4.94,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493102,CHEMBL2286216,C=CCSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Br)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,4.89,4.89,4.89,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494008,CHEMBL2287113,Cn1c(=O)n(-c2ccc(Br)cc2)c(=O)n1C,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.89,4.89,4.89,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493106,CHEMBL2286220,CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,4.86,4.86,4.86,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490191,CHEMBL2272864,O=c1c2c(sn1-c1ccc(Cl)cc1)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.86,4.86,4.86,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477269,CHEMBL2253330,C=CCN1C(=O)COc2cc(F)c(-n3nnc4nn(CC=C)cc4c3=O)cc21,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.83,4.83,4.83,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493112,CHEMBL2286226,COC(=O)CSc1nc2cc(-n3nc(C)n(C(F)F)c3=O)c(Cl)cc2s1,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,4.82,4.82,4.82,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1493098,CHEMBL2286213,Cc1nn(-c2cc3nc(SCCC(=O)O)sc3cc2Cl)c(=O)n1C(F)F,CHEMBL2366455,"Protoporphyrinogen oxidase, chloroplastic",Nicotiana tabacum,1.0,1.0,4.75,4.75,4.75,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490190,CHEMBL2272863,O=c1c2c(sn1-c1ccc(Br)cc1F)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.65,4.65,4.65,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494014,CHEMBL2287119,CCCn1c(=O)n(-c2ccc(Br)cc2)c(=S)n1CCC,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.61,4.61,4.61,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1477266,CHEMBL2253327,C#CCOc1cc(-n2nnc3nn(CC=C)cc3c2=O)c(F)cc1Cl,CHEMBL2242731,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.51,4.51,4.51,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494011,CHEMBL2287116,CCn1c(=O)n(-c2ccc(Br)cc2)c(=O)n1CC,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.44,4.44,4.44,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490187,CHEMBL2272860,O=c1c2c(sn1-c1ccc(Cl)cc1C(F)(F)F)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.43,4.43,4.43,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1490192,CHEMBL2272865,O=c1c2c(sn1-c1ccc(C(F)(F)F)cc1)CCCC2,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.31,4.31,4.31,Protoporphyrinogen oxidase / PPO,plant-wide,0
+1494007,CHEMBL2287112,O=c1[nH][nH]c(=S)n1-c1ccc(Br)cc1,CHEMBL2366512,Protoporphyrinogen IX oxidase,Zea mays,1.0,1.0,4.14,4.14,4.14,Protoporphyrinogen oxidase / PPO,plant-wide,0
+(164 rows),,,,,,,,,,,Protoporphyrinogen oxidase / PPO,plant-wide,0

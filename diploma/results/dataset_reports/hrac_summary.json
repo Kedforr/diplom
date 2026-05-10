@@ -1,0 +1,33 @@
+{
+  "hrac_raw_rows": 509,
+  "hrac_valid_smiles": 509,
+  "hrac_moa_rows": 314,
+  "hrac_moa_classes": 16,
+  "hrac_train_rows": 257,
+  "hrac_test_rows": 57,
+  "screening_rows": 130,
+  "screening_classes": {
+    "NP_Bacteria": 51,
+    "NP_Fungi": 48,
+    "NP_Plant": 23,
+    "NP_REST": 8
+  },
+  "moa_class_distribution": {
+    "B": 57,
+    "C1": 42,
+    "K3": 29,
+    "C2": 29,
+    "E": 28,
+    "O": 24,
+    "A": 21,
+    "K1": 18,
+    "N": 18,
+    "F2": 14,
+    "F1": 7,
+    "K2": 6,
+    "L": 6,
+    "M": 6,
+    "C3": 5,
+    "D": 4
+  }
+}

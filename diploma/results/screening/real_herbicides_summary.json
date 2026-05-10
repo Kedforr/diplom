@@ -1,0 +1,9 @@
+{
+  "molecules": 57,
+  "moa_accuracy": 0.9122807017543859,
+  "moa_top3_accuracy": 0.9649122807017544,
+  "inside_ad": 47,
+  "outside_ad": 10,
+  "mean_herbicide_likeness_score": 0.947409619883041,
+  "mean_target_support_score": 0.6148815436957081
+}

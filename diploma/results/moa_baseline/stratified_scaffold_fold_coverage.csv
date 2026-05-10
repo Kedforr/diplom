@@ -1,0 +1,6 @@
+fold,train_size,test_size,train_classes,test_classes,test_classes_missing_in_train
+1,207,107,14,15,2
+2,257,57,16,12,0
+3,263,51,16,14,0
+4,266,48,16,14,0
+5,263,51,16,14,0

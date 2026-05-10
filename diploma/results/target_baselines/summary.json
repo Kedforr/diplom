@@ -1,0 +1,53 @@
+[
+  {
+    "target_slug": "als_plant_wide",
+    "status": "ok",
+    "rows": 71,
+    "actives": 39,
+    "inactives": 32,
+    "feature_set": "maccs",
+    "model": "rf",
+    "accuracy_mean": 0.9148550724637681,
+    "f1_mean": 0.9265428824049513,
+    "mcc_mean": 0.8353963998751833,
+    "roc_auc_mean": 0.9482517482517482,
+    "accuracy_std": 0.03626206472464357,
+    "f1_std": 0.026018334343496558,
+    "mcc_std": 0.06768976356757868,
+    "roc_auc_std": 0.034955709712178096
+  },
+  {
+    "target_slug": "psii_d1_plant_wide",
+    "status": "ok",
+    "rows": 94,
+    "actives": 28,
+    "inactives": 66,
+    "feature_set": "morgan",
+    "model": "logreg",
+    "accuracy_mean": 0.9049059139784946,
+    "f1_mean": 0.8419312169312169,
+    "mcc_mean": 0.7784828203278024,
+    "roc_auc_mean": 0.9353535353535354,
+    "accuracy_std": 0.04324376148385469,
+    "f1_std": 0.05687061594366578,
+    "mcc_std": 0.0925186736225133,
+    "roc_auc_std": 0.039233897474198046
+  },
+  {
+    "target_slug": "protox_ppo_plant_wide",
+    "status": "ok",
+    "rows": 164,
+    "actives": 100,
+    "inactives": 64,
+    "feature_set": "morgan",
+    "model": "logreg",
+    "accuracy_mean": 0.81672278338945,
+    "f1_mean": 0.8470409129595665,
+    "mcc_mean": 0.6220637273254831,
+    "roc_auc_mean": 0.9208419823393087,
+    "accuracy_std": 0.06596023666298387,
+    "f1_std": 0.05380655278489208,
+    "mcc_std": 0.14229971883578457,
+    "roc_auc_std": 0.048043597830374804
+  }
+]
